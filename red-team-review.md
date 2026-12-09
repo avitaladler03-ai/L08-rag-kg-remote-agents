@@ -14,14 +14,14 @@ Reviewed against the lecturer's deck (steps 1–18 and the submission checklist)
 | 8–10 | Clean-session /context before and after, rows 9 and 10 in `measure.md` | `logs/measure_*/` with raw /context output and tool-call audit | PASS |
 | 10 | Partial answer → extra row with `--budget 4000` | row 10b | PASS |
 | 11 ✅ | `tokens.md`: cost per question, full/partial, build cost from cost.json, break-even, 3 sentences | `tokens.md` (no break-even exists) | PASS |
-| 12 | Remote Control: question typed in Chrome, answer shows kg-a | RC switched on for A; Chrome screenshot still to be taken | PARTIAL → to be closed before submission |
+| 12 | Remote Control: question typed in Chrome, answer shows kg-a | RC on for A; question typed in Chrome, answer from kg-a (screenshot step12, `logs/session_A_audit.txt`) | PASS |
 | 13 | Coordinator with the exact role prompt, replies "ready" | `logs/session_B_coordinator_audit.txt` | PASS |
 | 14 | ListAgents + SendMessage PING → PONG with the kg-a path | audit log, screenshot step14 | PASS |
 | 15 ✅ | Top 10 per million, budget 1500, populations from A, provenance column, missing data, manual check | `kg-b/combined-answer.md`; B never read kg-a files (audit) | PASS (values come from graphify's converted sheet text, documented) |
 | 16 | Fallback only if 14 fails | not used | PASS (N/A) |
 | 17 | Three safety answers (+ optional delete experiment) | README and reflection; A refused to relay the delete request | PASS |
 | 18 | `reflection.md` with the 4 points; submission tree | `reflection.md` | PASS |
-| — | README with every checkpoint screenshot and an explanation | 13 embedded images, all links resolve | PASS (step-12 image pending) |
+| — | README with every checkpoint screenshot and an explanation | 14 embedded images, all links resolve | PASS |
 | — | No credentials, Remote Control links, IDs or personal forms in the repo | grep scan; `.gitignore` | PASS |
 
 ## Defects found and fixed in this review

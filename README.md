@@ -153,7 +153,8 @@ Total billed tokens per question, including cache reads over all turns (`summary
 
 Remote Control was switched on for Agent A, the `kg-a` session. The session then appears in Chrome at claude.ai/code under the same account, while its tools keep running on this PC. The Remote Control link is a key and is **not** included anywhere in this repository.
 
-> **Status:** Remote Control is ON for Agent A, and the session is listed in Chrome at claude.ai/code. The Chrome screenshot of the step-12 question ("How many sheets and rows does countries.xlsx have? Which folder are you running in?") will be added in the next commit, together with Agent A's answer.
+![Remote Control in Chrome](screenshots/step12_remote_control_chrome.png)
+*Chrome, claude.ai/code, Agent A's session (the address bar is cropped out because the link is a key). The student typed the step-12 question in the browser. The local session in `kg-a` answered: 4 sheets (Population 239, Area 239, Info 239, Sources 4 data rows), running in `C:\Users\…\AI-Course\L07\kg-a`. The "Environment → Remote Control" panel shows the session is bridged. The same turn is in the local session transcript (`logs/session_A_audit.txt`): the browser is only the screen and keyboard, and the harness runs on the PC.*
 
 ## Steps 13–14 · Coordinator and PING/PONG
 

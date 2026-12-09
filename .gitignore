@@ -1,0 +1,10 @@
+# local working files
+PROGRESS.md
+__pycache__/
+*.pyc
+~$*.xlsx
+.venv/
+# never commit secrets or Remote Control links
+.env
+*.key
+remote-control-link*.txt

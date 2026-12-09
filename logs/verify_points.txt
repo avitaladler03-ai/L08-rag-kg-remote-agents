@@ -1,0 +1,12 @@
+WIKI summary: Faroe Islands | 1
+WIKI summary: Russia/ USSR | 30
+WIKI summary: Taiwan | 1–6[Note 4]
+WIKI summary: China | 3
+WIKI summary: Tibet | 1
+WIKI summary: Yugoslavia | 1
+WIKI summary: Germany | 116
+WIKI summary: Iceland | 3
+WIKI summary: Saint Lucia | 2
+Faroe section mentions Finsen: False
+xlsx 2026 rows: 13 [('Anne Carson', 'Literature'), ('Anne Carson', 'Literature'), ('Francis Halzen', 'Physics'), ('Francis Halzen', 'Physics'), ('Georg Nagel', 'Physiology or Medicine'), ('Henri B. Kagan', 'Chemistry'), ('Karl Deisseroth', 'Physiology or Medicine'), ('Kensō Soai', 'Chemistry'), ('Michael Woodford', 'Economic Sciences'), ('Navi Pillay', 'Peace'), ('Navi Pillay', 'Peace'), ('Peter Hegemann', 'Physiology or Medicine'), ('Robert E. Hall', 'Economic Sciences')]
+WIKI 2026 row text: >2026 Francis Halzen Henri B. Kagan ; Kensō Soai Karl Deisseroth ; Peter Hegemann ; Georg Nagel Anne Carson Navi Pillay Robert E. Hall ; Michael Woodford 50-year secrecy rule The Committee neither informs the media nor the candidates themselves of the names of the nominees. Insofar as specific names frequently appear in the early predictions of who will receive the award in any given year, this is either pure speculation or inside information from the person or people who submitted the nomination. After fifty years, the database of nominations maintained by the Nobel Committee is made available to the public. [ 17 ] Statutes of the Nobel Foundation, § 10, states: A prize-awarding body may, however, after due consideration in each individual case, permit access to m

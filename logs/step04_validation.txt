@@ -1,0 +1,22 @@
+== Sheets / tables / data rows ==
+countries.xlsx  Population  tblPopulation  rows= 239 cols=['Country', 'Population', 'Date']
+countries.xlsx  Area        tblArea        rows= 239 cols=['Country', 'Area_km2']
+countries.xlsx  Info        tblInfo        rows= 239 cols=['Country', 'Continent', 'Capital']
+countries.xlsx  Sources     tblSources     rows=   4 cols=['Sheet', 'URL', 'Retrieved']
+nobel.xlsx      ByCountry   tblByCountry   rows=  81 cols=['Country', 'Laureates']
+nobel.xlsx      Laureates   tblLaureates   rows= 418 cols=['Name', 'Year', 'Category', 'Country']
+nobel.xlsx      ByCategory  tblByCategory  rows=   6 cols=['Category', 'Count']
+nobel.xlsx      Sources     tblSources     rows=   4 cols=['Sheet', 'URL', 'Retrieved']
+
+== ByCountry names without exact match in Info: 0 []
+== Laureates.Country values without match in Info: []
+== Laureates rows with empty Country: 7
+== ByCountry empty Laureates: ['Taiwan']
+== Population empty: 0
+== Laureates year range: 2000 2026
+== Has Israel / United States in ByCountry: True True
+
+== Spot checks vs live Wikipedia (pandas.read_html of the live page) ==
+Population Israel: xlsx=10310300 | wikipedia: Population = 10310300.0
+Population Sweden: xlsx=10623148 | wikipedia: Population = 10623148.0
+Laureates United States: xlsx=426 | wikipedia: Number of Nobel laureates (number of Nobel Prizes) = 426 (429)[Note 1]

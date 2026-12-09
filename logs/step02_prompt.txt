@@ -1,0 +1,15 @@
+Build the Excel file countries.xlsx in this folder from Wikipedia.
+Download tables with Python: uv run --with pandas --with lxml
+--with openpyxl --with requests (send a User-Agent header).
+Sources:
+- List_of_countries_and_dependencies_by_population
+- List_of_countries_and_dependencies_by_area
+- a Wikipedia list of countries by continent (find the page)
+Sheets, each formatted as a named Excel Table:
+1. Population (Country, Population, Date) -> tblPopulation
+2. Area (Country, Area_km2) -> tblArea
+3. Info (Country, Continent, Capital) -> tblInfo
+4. Sources (Sheet, URL, Retrieved) -> tblSources
+Use the same English country name in every sheet.
+Never invent numbers: leave a missing value empty.
+At the end print the row count of each sheet.

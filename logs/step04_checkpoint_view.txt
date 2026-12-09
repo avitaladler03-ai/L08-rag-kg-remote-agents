@@ -1,0 +1,29 @@
+== Sheets / tables / data rows ==
+countries.xlsx  Population  tblPopulation  rows= 239 cols=['Country', 'Population', 'Date']
+countries.xlsx  Area        tblArea        rows= 239 cols=['Country', 'Area_km2']
+countries.xlsx  Info        tblInfo        rows= 239 cols=['Country', 'Continent', 'Capital']
+countries.xlsx  Sources     tblSources     rows=   4 cols=['Sheet', 'URL', 'Retrieved']
+nobel.xlsx      ByCountry   tblByCountry   rows=  81 cols=['Country', 'Laureates']
+nobel.xlsx      Laureates   tblLaureates   rows= 418 cols=['Name', 'Year', 'Category', 'Country']
+nobel.xlsx      ByCategory  tblByCategory  rows=   6 cols=['Category', 'Count']
+nobel.xlsx      Sources     tblSources     rows=   4 cols=['Sheet', 'URL', 'Retrieved']
+
+== ByCountry names without exact match in Info: 0 []
+== Laureates.Country values without match in Info: []
+== Laureates rows with empty Country: 7
+== ByCountry empty Laureates: ['Taiwan']
+== Population empty: 0
+== Laureates year range: 2000 2026
+== Has Israel / United States in ByCountry: True True
+
+== Spot checks vs live Wikipedia (pandas.read_html of the live page) ==
+Population Israel: xlsx=10310300 | wikipedia: Population = 10310300.0
+Population Sweden: xlsx=10623148 | wikipedia: Population = 10623148.0
+Laureates United States: xlsx=426 | wikipedia: Number of Nobel laureates (number of Nobel Prizes) = 426 (429)[Note 1]
+# Step 4 - agent answer to the lecturer comparison prompt (kg-b)
+
+**None.** All 81 countries in `ByCountry` match an entry in the Info sheet of `countries.xlsx` exactly.
+
+- **How I compared:** I took the Country column of `nobel.xlsx` → `ByCountry` (81 rows, header skipped) and looked each name up in the Country column of `..\kg-a\countries.xlsx` → `Info` (239 rows). The match was exact and case-sensitive.
+- **Names that often differ between sources also matched:** Czech Republic, Timor-Leste, Democratic Republic of the Congo, North Macedonia, Taiwan, Hong Kong, Faroe Islands, Palestine, South Korea, Russia, Vietnam and Myanmar.
+

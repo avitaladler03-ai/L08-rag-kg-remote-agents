@@ -1,0 +1,4 @@
+Use ListAgents to list the other Claude sessions on this PC.
+Find the session running in ...\L07\kg-a.
+Send it: "PING from coordinator. Reply PONG and the folder
+you run in." Then show me its reply.

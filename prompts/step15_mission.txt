@@ -1,0 +1,10 @@
+Mission: which 10 countries have the most Nobel laureates
+per million inhabitants?
+1. Local: /graphify query "Top 25 countries by number of
+   Nobel laureates" --budget 1500 on YOUR graph.
+2. Remote: send the 25 country names to the kg-a session
+   and ask it to answer from ITS graph: population of each.
+3. Combine: laureates / (population / 1,000,000).
+4. Write combined-answer.md: the table, which session gave
+   each number, and countries with missing data.
+Do not read ..\kg-a files yourself.

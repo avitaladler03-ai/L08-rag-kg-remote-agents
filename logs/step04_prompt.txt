@@ -1,0 +1,3 @@
+Compare nobel.xlsx with ..\kg-a\countries.xlsx.
+List every country in ByCountry that has no exact match
+in the Info sheet of countries.xlsx. Do not change any file.

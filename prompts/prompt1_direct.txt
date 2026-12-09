@@ -1,0 +1,6 @@
+Answer using only these two Excel files:
+kg-a\countries.xlsx and kg-b\nobel.xlsx.
+Do not use any graphify-out folder.
+Question: Which 5 countries have the
+most Nobel laureates per million
+inhabitants? Show the 5 numbers.

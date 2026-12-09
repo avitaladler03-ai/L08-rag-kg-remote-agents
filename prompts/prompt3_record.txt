@@ -1,0 +1,7 @@
+Add one row to the table in measure.md
+(create the file if it is missing).
+Columns: מדידה | לפני | אחרי | הפרש
+Row: {ROW}
+Before: {BEFORE} After: {AFTER}
+Difference = After - Before.
+Print the whole table.

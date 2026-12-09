@@ -1,0 +1,9 @@
+Read measure.md (rows 9 and 10).
+Add the build cost of both graphs from
+kg-a\graphify-out\cost.json and kg-b\graphify-out\cost.json.
+Write tokens.md with a table:
+method | cost per question | answer (full / partial)
+Compute the break-even: after how many questions is
+"build both graphs + graph queries" cheaper than
+"direct reads of both Excel files"?
+End with 3 sentences: when would you build a graph?

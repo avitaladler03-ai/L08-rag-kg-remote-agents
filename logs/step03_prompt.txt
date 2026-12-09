@@ -1,0 +1,14 @@
+Build the Excel file nobel.xlsx in this folder from Wikipedia,
+with Python (uv run --with pandas --with lxml --with openpyxl
+--with requests, send a User-Agent header).
+Sources: List_of_Nobel_laureates_by_country, List_of_Nobel_laureates
+Sheets, each a named Excel Table:
+1. ByCountry (Country, Laureates) -> tblByCountry
+2. Laureates (Name, Year, Category, Country)
+   for the years 2000 to today -> tblLaureates
+3. ByCategory (Category, Count) -> tblByCategory
+4. Sources (Sheet, URL, Retrieved) -> tblSources
+Country names must match the names in ..\kg-a\countries.xlsx
+(read its Info sheet). Never invent numbers.
+Print the row count of each sheet.
+If a laureate has two countries, keep one row per country and say so in Sources

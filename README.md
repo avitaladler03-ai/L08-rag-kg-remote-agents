@@ -211,6 +211,8 @@ See [`reflection.md`](reflection.md), written with the lecturer's step-18 prompt
 - **Sampling variance:** graph extraction is LLM-based. Another build may produce different nodes; the slides note that every pair gets different numbers.
 - **Historical states:** Russia/USSR is merged following Wikipedia's own row. Tibet and Yugoslavia are excluded. Taiwan has no count.
 
+- **Investigated fixes (steps 7 and 15):** Fix options were investigated without spending model tokens (decision: keep as is). graphify `explain "Israel"` finds no node. `graphify section` only reads Markdown headings that are graph nodes, and the converted sheets are not. graphify's built-in xlsx structure extractor is disabled in 0.9.129 and would only add sheets and headers, not rows. Getting row-level nodes would need an LLM rebuild (`--mode deep`, estimated 100–150k tokens per graph, with no guarantee) or hand-injected nodes, which would no longer be a graphify-built graph. The slides expect a partial graph answer in step 10 and ask for honest reporting, so the measured graphs and results are kept unchanged.
+
 ## Reproduction
 
 ```powershell

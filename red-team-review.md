@@ -30,6 +30,9 @@ Reviewed against the lecturer's deck (steps 1–18 and the submission checklist)
 - **Minor:** two Excel screenshots were partly covered by an overlay window. They were replaced with Name Box captures that show all table names.
 - **Minor:** `reflection.md` was missing the scope difference between the step-9 and step-15 rankings. A paragraph was added.
 
+## Fix options investigated (steps 7 and 15)
+Fix options were investigated without spending model tokens (decision: keep as is). graphify `explain "Israel"` finds no node. `graphify section` only reads Markdown headings that are graph nodes, and the converted sheets are not. graphify's built-in xlsx structure extractor is disabled in 0.9.129 and would only add sheets and headers, not rows. Getting row-level nodes would need an LLM rebuild (`--mode deep`, estimated 100–150k tokens per graph, with no guarantee) or hand-injected nodes, which would no longer be a graphify-built graph. The slides expect a partial graph answer in step 10 and ask for honest reporting, so the measured graphs and results are kept unchanged.
+
 ## Remaining risks
 - Graphs are summary-level (no Israel node), so graph-only answers are partial. This is a real result, reported rather than hidden.
 - The lecturer's prompts were delivered to sessions A and B by an orchestrating Claude session rather than typed by hand. The prompt text is verbatim, and the transcripts are in `logs/`.

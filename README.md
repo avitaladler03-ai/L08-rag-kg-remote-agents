@@ -153,7 +153,7 @@ Total billed tokens per question, including cache reads over all turns (`summary
 
 Remote Control was switched on for Agent A, the `kg-a` session. The session then appears in Chrome at claude.ai/code under the same account, while its tools keep running on this PC. The Remote Control link is a key and is **not** included anywhere in this repository.
 
-STEP12_PLACEHOLDER
+> **Status:** Remote Control is ON for Agent A, and the session is listed in Chrome at claude.ai/code. The Chrome screenshot of the step-12 question ("How many sheets and rows does countries.xlsx have? Which folder are you running in?") will be added in the next commit, together with Agent A's answer.
 
 ## Steps 13–14 · Coordinator and PING/PONG
 

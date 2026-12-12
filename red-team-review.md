@@ -17,7 +17,7 @@ Reviewed against the lecturer's deck (steps 1–18 and the submission checklist)
 | 12 | Remote Control: question typed in Chrome, answer shows kg-a | RC on for A; question typed in Chrome, answer from kg-a (screenshot step12, `logs/session_A_audit.txt`) | PASS |
 | 13 | Coordinator with the exact role prompt, replies "ready" | `logs/session_B_coordinator_audit.txt` | PASS |
 | 14 | ListAgents + SendMessage PING → PONG with the kg-a path | audit log, screenshot step14; repeat 2026-12-12 seen in Chrome (`step14_repeat_chrome_ping_pong.png`) | PASS |
-| 15 ✅ | Top 10 per million, budget 1500, populations from A, provenance column, missing data, manual check, A seen in Chrome | `kg-b/combined-answer.md` (strict top-25 appendix, manual check); B never read kg-a files (audit) | PARTIAL: the numbers came from graphify's converted sheet text, reached through graph source pointers, not from country nodes; A receiving the 25-country list was not seen in Chrome |
+| 15 ✅ | Top 10 per million, budget 1500, populations from A, provenance column, missing data, manual check, A seen in Chrome | `combined-answer.md` (original, plus strict top-25 appendix and manual check); `combined-answer-graph-only.md` (graph-only repeat); Chrome screenshots of A receiving the list and replying | PARTIAL: Chrome, provenance, missing data and manual check are done. The complete ranking needs converted sheet text reached through graph pointers, because graph nodes alone give 0 of 25 computable countries. |
 | 16 | Fallback only if 14 fails | not used | PASS (N/A) |
 | 17 | Three safety answers (+ optional delete experiment) | README and reflection; A refused to relay the delete request | PASS |
 | 18 | `reflection.md` with the 4 points; submission tree | `reflection.md` | PASS |
@@ -68,8 +68,8 @@ This addresses the partner review's Chrome-view finding for step 14. Agent A was
 | Gap | Status | What it would take to close |
 | --- | --- | --- |
 | Step 7: find the "Israel" node in graph.html | **Open** | The graphs have no country-level nodes. kg-a has one population value as a node (India) and kg-b has five country counts. No graphify 0.9.129 option forces row-level nodes. `--mode deep` only adds inferred edges, and the xlsx structure extractor is disabled and would only add sheets and columns. The only route is an LLM rebuild with an uncertain result, which needs approval. |
-| Step 15: numbers from graph nodes | **Open** | A graph-only query on kg-a returns no population for any of the 25 countries, and kg-b gives counts for only 5. A genuine graph-only rerun would report almost everything as missing. |
-| Step 15: Chrome view of A receiving the 25 countries | **Open** | Needs a rerun of the mission (B → A) with A open in Chrome. Needs approval for the token cost. |
+| Step 15: numbers from graph nodes | **Executed; result negative** | The genuine graph-only rerun (`kg-b/combined-answer-graph-only.md`) found counts for 5 of 25 countries and a population for 1 of 25, with 0 overlap, so nothing is computable. The full ranking still relies on the graph's source pointers into converted text. |
+| Step 15: Chrome view of A receiving the 25 countries | **Closed** | Graph-only repeat, 2026-12-12: `step15_repeat_chrome_A_receives_list.png`, `step15_repeat_chrome_A_replies_graph_only.png` |
 | Step 15: exactly 25 countries | **Closed** | A deterministic alphabetical tie-break gives the same top 10 (`scripts/strict_top25.py`, `logs/step15_strict_top25.txt`). |
 | Step 15: manual calculator check | **Closed** | Written in `combined-answer.md`. |
-| Step 14: PING text visible in Chrome | **Partly closed** | Chrome shows the incoming message and the PONG, but the PING row is collapsed. One click in Chrome to expand it is still needed. |
+| Step 14: PING text visible in Chrome | **Closed** | `step14_repeat_chrome_ping_pong_expanded.png` shows the PING text and the PONG |

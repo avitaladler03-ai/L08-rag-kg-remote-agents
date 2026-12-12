@@ -165,6 +165,8 @@ Remote Control was switched on for Agent A, the `kg-a` session. The session then
 - **Repeat on 2026-12-12 (new evidence, added after the partner review):** Agent A was reopened with Remote Control on and shown in Chrome. The coordinator was sent the lecturer's step-14 prompt again and sent a new PING through ListAgents and SendMessage. In Chrome, Agent A shows the incoming message and its PONG with the kg-a folder. The original step-14 evidence above is unchanged. The step-15 request was not repeated: a graph-only rerun (about 30–50k tokens) would return missing populations for nearly all 25 countries.
 
 ![Step 14 repeat: Agent A in Chrome receives the PING and answers PONG](screenshots/step14_repeat_chrome_ping_pong.png)
+
+![Step 14 repeat, expanded: the PING text and the PONG reply in Agent A, seen in Chrome](screenshots/step14_repeat_chrome_ping_pong_expanded.png)
 - The message went over a local Windows named pipe (`\\.\pipe\LOCAL\cc-msg-…`), not over the internet. The step-16 fallback (`claude -p` inside kg-a) was **not needed**.
 
 ![PING/PONG transcript](screenshots/step14_ping_pong_transcript.png)
@@ -190,7 +192,13 @@ Remote Control was switched on for Agent A, the `kg-a` session. The session then
 | 10 | Israel | 14 | 10,310,300 | 1.36 |
 
 **Manual check:** Sweden 34 ÷ 10.623148 = 3.20. Sweden (3.20) and Switzerland (2.94) have exactly the same values as in the direct read, which cross-checks the two pipelines.
-**Exactly 25 (added 2026-12-12):** Three countries tie at 25th place. A strict top 25 that breaks ties alphabetically gives the same top 10 (`scripts/strict_top25.py`, appendix in `kg-b/combined-answer.md`). A manual calculator check of Sweden (34 ÷ 10.623148 = 3.2006) is recorded there too. Status against the checkpoint: **partial**. The numbers came from graphify's converted sheet text, reached through graph source pointers rather than country nodes, and A receiving the list was not seen in Chrome. See the compliance audit in `red-team-review.md`.
+**Graph-only repeat (2026-12-12, new execution; the original mission above is unchanged):** The coordinator was sent the lecturer's mission again, with two extra rules: numbers may come only from graph node labels printed by `graphify query` / `explain`, and the list is the strict top 25. B ran the step-1 query on its graph and sent the 25 names to Agent A, including the slide's sentence "Answer only with /graphify query on your graph, and say so". Agent A answered from its graph only. Result (`kg-b/combined-answer-graph-only.md`): kg-b's graph has laureate counts for 5 of the 25 countries, kg-a's graph has a population for only 1 (India), and **no country has both**. So no per-million value can be computed from graph nodes alone. All missing values are listed. In Chrome, Agent A is seen receiving the 25-country list and answering:
+
+![Step 15 graph-only repeat: Agent A in Chrome receives the 25-country list](screenshots/step15_repeat_chrome_A_receives_list.png)
+
+![Step 15 graph-only repeat: Agent A's graph-only reply in Chrome, with only India found](screenshots/step15_repeat_chrome_A_replies_graph_only.png)
+
+**Exactly 25 (added 2026-12-12):** Three countries tie at 25th place. A strict top 25 that breaks ties alphabetically gives the same top 10 (`scripts/strict_top25.py`, appendix in `kg-b/combined-answer.md`). A manual calculator check of Sweden (34 ÷ 10.623148 = 3.2006) is recorded there too. Status against the checkpoint: A receiving the list and answering is now seen in Chrome (graph-only repeat). The full ranking still depends on graphify's converted sheet text, reached through graph source pointers, because the graph nodes alone cannot answer. See the compliance audit in `red-team-review.md`.
 
 **Limitation:** the mission covers only the top 25 countries by laureate count, as the prompt asks. Faroe Islands, Saint Lucia and Iceland lead the all-country ranking but fall outside that scope, and `combined-answer.md` says so. The graph nodes alone could not answer the question. The agents had to follow the graph's source pointers into `graphify-out/converted/`.
 

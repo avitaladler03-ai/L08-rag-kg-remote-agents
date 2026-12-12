@@ -1,0 +1,38 @@
+{
+  "India.md": {
+    "mtime": 1797105820.9108045,
+    "seen": 1797106181.7491155,
+    "ast_hash": "6261c85ef71d0721b93db21629451f26",
+    "semantic_hash": "6261c85ef71d0721b93db21629451f26"
+  },
+  "Israel.md": {
+    "mtime": 1797105820.9108045,
+    "seen": 1797106181.7491205,
+    "ast_hash": "28effbebefb477860554fc8c8dbc86eb",
+    "semantic_hash": "28effbebefb477860554fc8c8dbc86eb"
+  },
+  "Norway.md": {
+    "mtime": 1797105820.9108045,
+    "seen": 1797106181.749123,
+    "ast_hash": "99493df9534c4f268953c58d886c99e1",
+    "semantic_hash": "99493df9534c4f268953c58d886c99e1"
+  },
+  "Sweden.md": {
+    "mtime": 1797105820.9098969,
+    "seen": 1797106181.7491243,
+    "ast_hash": "358c1e1b272a9247585f763edb4ce184",
+    "semantic_hash": "358c1e1b272a9247585f763edb4ce184"
+  },
+  "Switzerland.md": {
+    "mtime": 1797105820.9108045,
+    "seen": 1797106181.7491255,
+    "ast_hash": "29ea23e85c096a1c3e31daa9f5a1b39f",
+    "semantic_hash": "29ea23e85c096a1c3e31daa9f5a1b39f"
+  },
+  "United_States.md": {
+    "mtime": 1797105820.9098969,
+    "seen": 1797106181.7491264,
+    "ast_hash": "8ffdaa71c95432e47dbbc1688e175ae3",
+    "semantic_hash": "8ffdaa71c95432e47dbbc1688e175ae3"
+  }
+}

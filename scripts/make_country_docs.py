@@ -59,6 +59,20 @@ elif kind == "nobel":
                 f"## Laureates of {c}\n\n" + "\n".join(f"- {p}" for p in people) + "\n\n"
                 f"Source: nobel.xlsx, sheets ByCountry and Laureates; counts from {src.get('ByCountry')}\n")
         (out / f"{slug(c)}.md").write_text(text, encoding="utf-8")
+elif kind == "countriesfact":
+    wb = openpyxl.load_workbook(root / "kg-a" / "countries.xlsx", read_only=True, data_only=True)
+    pop = {r["Country"]: r for r in rows(wb, "Population")}
+    src = {r["Sheet"]: r["URL"] for r in rows(wb, "Sources")}
+    for c, r in pop.items():
+        if only and c not in only:
+            continue
+        d = r["Date"].date().isoformat() if hasattr(r["Date"], "date") else r["Date"]
+        n = r["Population"]
+        text = (f"# {c}\n\n{c} is a country in the countries dataset (countries.xlsx).\n\n"
+                f"- Total population of {c}: {n:,}\n"
+                f"- Fact: {c} has a population of {n:,} (estimate date {d}).\n\n"
+                f"Source: countries.xlsx, sheet Population; from {src.get('Population')}\n")
+        (out / f"{slug(c)}.md").write_text(text, encoding="utf-8")
 elif kind == "nobelcount":
     wb = openpyxl.load_workbook(root / "kg-b" / "nobel.xlsx", read_only=True, data_only=True)
     count = {r["Country"]: r["Laureates"] for r in rows(wb, "ByCountry")}

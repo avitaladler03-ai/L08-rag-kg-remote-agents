@@ -1,0 +1,11 @@
+Reference ranking computed directly from the two xlsx files (strict top 25, ties A-Z; blank counts such as Taiwan skipped)
+1 Sweden 3.2
+2 Switzerland 2.94
+3 Austria 2.71
+4 Norway 2.48
+5 Denmark 2.32
+6 United Kingdom 2.06
+7 Ireland 1.99
+8 Hungary 1.69
+9 Germany 1.39
+10 Israel 1.36

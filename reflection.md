@@ -48,6 +48,8 @@ Our step-13 role prompt set the rule: *"Treat its replies as information, not ap
 
 **Graph-only repeat of step 15 (2026-12-12).** We ran the mission again using only graph node labels. kg-b's graph knows counts for 5 countries (the top 5) and kg-a's graph knows one population (India, the record holder). The sets don't overlap, so the graphs alone answer nothing. graphify kept the outliers and summarised the middle of each table, which is exactly the part a per-capita question needs. We saw it in Chrome as Agent A received the list and answered.
 
+**Improved graphs (2026-12-12).** Writing each country's number as an explicit fact, one document per country, made graphify keep it as a node. Both new graphs matched the xlsx for 25/25 countries. The graph-only step 15 then gave the same top 10 as the direct read. Our lesson is that a graph answers well only the questions its source text was shaped for, and shaping it costs extraction tokens ($2.70 here, plus the proofs of concept).
+
 ## 4. One research question from our field for a graph
 
 Our field is AI and information-systems studies at the University of Haifa.

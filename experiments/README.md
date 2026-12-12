@@ -30,3 +30,19 @@
 - **Result: success.** The extractor made the count its own node, linked from the country node: `Sweden --references--> "Sweden Nobel Laureates: 34 (2000 to today)"`, and the same for Israel with 14. `graphify explain "Sweden"` prints the node, so the number is retrievable through the supported query CLI, not only from graph.json.
 - Checked against nobel.xlsx ByCountry: Israel 14, Sweden 34. Both match.
 - Query options: `graphify query` and `explain` print labels and edges only. graphify's MCP `get_node` prints only a node's `attributes` field, not the top-level fields where poc-a stored population. Numbers are therefore reliably queryable only when the extractor makes them part of a node label, as it did here.
+
+## Improved graphs for the 25 countries (2026-12-12)
+Each country is stated as one fact per document. The same script was used with the `countriesfact` and `nobelcount` modes, and each graph was built with the normal `/graphify .`. graph.json was not edited by hand.
+
+| Graph | Built from | Validation against xlsx (`scripts/validate_fact_graph.py`) | Build cost |
+| --- | --- | --- | ---: |
+| `kg-a-25/` | 25 population facts from countries.xlsx | **25/25 match** (`kg-a-25-validation.txt`) | $1.07 |
+| `kg-b-25/` | 25 laureate-count facts from nobel.xlsx | **25/25 match** (`kg-b-25-validation.txt`) | $1.63 |
+
+A population fact test on 2 countries (`poc-d/`, $1.00) ran first and confirmed that a stated population becomes its own node, for example "Israel population: 10,310,300".
+
+- **Step 7 repeat:** `graphify explain "Israel"` finds the node in both improved graphs. In graph.html, searching "Israel" finds it (screenshots `step07_experiments_kg-a-25_*.png` and `step07_experiments_kg-b-25_*.png`).
+- **Step 15 repeat:** the lecturer's mission was sent to coordinator B with the improved graphs. Both sessions used only `graphify query`. B sent the 25 names to Agent A by SendMessage, and A answered from `kg-a-25`. Result: `kg-b/combined-answer-improved-graphs.md`, with all 25 counts and 25 populations and nothing missing.
+- **Verification:** the top 10 is identical, in the same order, to the reference computed directly from the two xlsx files (`reference_top10_from_xlsx.txt`): Sweden 3.20, Switzerland 2.94, Austria 2.71, Norway 2.48, Denmark 2.32, United Kingdom 2.06, Ireland 1.99, Hungary 1.69, Germany 1.39, Israel 1.36.
+- **Measurements:** steps 8–11 (`measure.md`, `tokens.md`) measure the original graphs and stay valid for them. These improved graphs are a separate experiment, and their build cost ($2.70 for the two 25-country graphs, plus $5.74 of proofs of concept) is reported here, not in `tokens.md`. They hold only the 25 countries that step 15 needs, so a direct-versus-graph comparison on them would not measure the same corpus. For that reason the measurements were not repeated.
+- **Trade-off:** this works because we chose which facts to state. The graph answers the question we prepared it for, which is the limit of graph RAG that these experiments show.

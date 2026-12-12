@@ -1,0 +1,26 @@
+United States   excel=     341784857 graph=United States population 341,784,857 (estimate 2025-07-01)  OK
+United Kingdom  excel=      69487000 graph=United Kingdom population 69,487,000 (estimate 2025-06-30)  OK
+Germany         excel=      83298787 graph=Germany population 83,298,787 (estimate 2026-06-30)  OK
+France          excel=      69081996 graph=France population 69,081,996 (estimate 2026-01-01)  OK
+Japan           excel=     122430000 graph=Japan population 122,430,000 (estimate 2026-11-01)  OK
+Sweden          excel=      10623148 graph=Sweden population 10,623,148 (estimate 2026-10-31)  OK
+Canada          excel=      41798407 graph=Canada population 41,798,407 (estimate 2026-07-01)  OK
+Russia          excel=     146028325 graph=Russia population 146,028,325 (estimate 2025-01-01)  OK
+Switzerland     excel=       9175991 graph=Switzerland population 9,175,991 (estimate 2026-09-30)  OK
+Austria         excel=       9228795 graph=Austria population 9,228,795 (estimate 2026-10-01)  OK
+Netherlands     excel=      18192693 graph=Netherlands population 18,192,693 (estimate 2026-09-30)  OK
+Italy           excel=      58946570 graph=Italy population 58,946,570 (estimate 2026-08-31)  OK
+Poland          excel=      37212000 graph=Poland population 37,212,000 (estimate 2026-09-30)  OK
+Hungary         excel=       9488428 graph=Hungary population 9,488,428 (estimate 2026-01-01)  OK
+Australia       excel=      27921150 graph=Australia population 27,921,150 (estimate 2026-03-31)  OK
+Denmark         excel=       6044001 graph=Denmark population 6,044,001 (estimate 2026-10-01)  OK
+Israel          excel=      10310300 graph=Israel population 10,310,300 (estimate 2026-10-31)  OK
+Norway          excel=       5646598 graph=Norway population 5,646,598 (estimate 2026-10-30)  OK
+India           excel=    1429404000 graph=India population 1,429,404,000 (estimate 2026-07-01)  OK
+Belgium         excel=      11956868 graph=Belgium population 11,956,868 (estimate 2026-10-01)  OK
+South Africa    excel=      63522380 graph=South Africa population 63,522,380 (estimate 2026-06-30)  OK
+Ireland         excel=       5525600 graph=Ireland population 5,525,600 (estimate 2026-04-01)  OK
+Spain           excel=      49935642 graph=Spain population 49,935,642 (estimate 2026-10-01)  OK
+Ukraine         excel=      28500000 graph=Ukraine population 28,500,000 (estimate 2026-07-01)  OK
+Belarus         excel=       9056080 graph=Belarus population 9,056,080 (estimate 2026-01-01)  OK
+25/25 match

@@ -1,0 +1,26 @@
+United States   excel=           426 graph=United States has 426 Nobel laureates (2000 to today)  OK
+United Kingdom  excel=           143 graph=United Kingdom has 143 Nobel laureates (2000 to today)  OK
+Germany         excel=           116 graph=Germany has 116 Nobel laureates (2000 to today)  OK
+France          excel=            78 graph=France has 78 Nobel laureates (2000 to today)  OK
+Japan           excel=            34 graph=Japan has 34 Nobel laureates (2000 to today)  OK
+Sweden          excel=            34 graph=Sweden has 34 Nobel laureates (2000 to today)  OK
+Canada          excel=            30 graph=Canada has 30 Nobel laureates (2000 to today)  OK
+Russia          excel=            30 graph=Russia has 30 Nobel laureates (2000 to today)  OK
+Switzerland     excel=            27 graph=Switzerland has 27 Nobel laureates (2000 to today)  OK
+Austria         excel=            25 graph=Austria has 25 Nobel laureates (2000 to today)  OK
+Netherlands     excel=            22 graph=Netherlands has 22 Nobel laureates (2000 to today)  OK
+Italy           excel=            21 graph=Italy has 21 Nobel laureates (2000 to today)  OK
+Poland          excel=            19 graph=Poland has 19 Nobel laureates (2000 to today)  OK
+Hungary         excel=            16 graph=Hungary has 16 Nobel laureates (2000 to today)  OK
+Australia       excel=            15 graph=Australia has 15 Nobel laureates (2000 to today)  OK
+Denmark         excel=            14 graph=Denmark has 14 Nobel laureates (2000 to today)  OK
+Israel          excel=            14 graph=Israel has 14 Nobel laureates (2000 to today)  OK
+Norway          excel=            14 graph=Norway has 14 Nobel laureates (2000 to today)  OK
+India           excel=            13 graph=India has 13 Nobel laureates (2000 to today)  OK
+Belgium         excel=            12 graph=Belgium has 12 Nobel laureates (2000 to today)  OK
+South Africa    excel=            12 graph=South Africa has 12 Nobel laureates (2000 to today)  OK
+Ireland         excel=            11 graph=Ireland has 11 Nobel laureates (2000 to today)  OK
+Spain           excel=             8 graph=Spain has 8 Nobel laureates (2000 to today)  OK
+Ukraine         excel=             7 graph=Ukraine has 7 Nobel laureates (2000 to today)  OK
+Belarus         excel=             6 graph=Belarus has 6 Nobel laureates (2000 to today)  OK
+25/25 match

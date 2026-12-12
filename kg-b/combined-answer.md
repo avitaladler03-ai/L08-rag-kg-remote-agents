@@ -67,3 +67,37 @@
 - **Organizations** (UN, EU, IPCC, …) have no country and are left out of the counts (node "Laureates Without Country (Organizations)").
 - **Multi-country laureates** count once for each country they're credited to (e.g. Michael Levitt, 4 countries). Country totals therefore overlap and add up to more than the number of laureates.
 - **Population dates differ** (2025-01-01 to 2026-11-01). Ukraine's figure (28.5 M, as of 2026-07-01) is the value in kg-a's source, which may count residents differently from older estimates. This doesn't change the top 10.
+
+## Appendix (added 2026-12-12): exactly 25 countries
+
+*This was added after the partner review. The mission output above is unchanged.* Step 15 asks for the top 25 countries. Three countries tie at 25th place with 6 laureates each. Rule: ties at the cut-off are broken alphabetically by English country name (A–Z), so Belarus is kept and Czech Republic and Egypt are dropped. The script `scripts/strict_top25.py` applies this rule to the same mission data (laureates from kg-b, populations reported by Agent A) and saves its output to `logs/step15_strict_top25.txt`. The top 10 is **identical** to the mission's top 10.
+
+| Rank | Country | Laureates (kg-b) | Population (kg-a) | Per million |
+| ---: | --- | ---: | ---: | ---: |
+| 1 | Sweden | 34 | 10,623,148 | 3.201 |
+| 2 | Switzerland | 27 | 9,175,991 | 2.942 |
+| 3 | Austria | 25 | 9,228,795 | 2.709 |
+| 4 | Norway | 14 | 5,646,598 | 2.479 |
+| 5 | Denmark | 14 | 6,044,001 | 2.316 |
+| 6 | United Kingdom | 143 | 69,487,000 | 2.058 |
+| 7 | Ireland | 11 | 5,525,600 | 1.991 |
+| 8 | Hungary | 16 | 9,488,428 | 1.686 |
+| 9 | Germany | 116 | 83,298,787 | 1.393 |
+| 10 | Israel | 14 | 10,310,300 | 1.358 |
+| 11 | United States | 426 | 341,784,857 | 1.246 |
+| 12 | Netherlands | 22 | 18,192,693 | 1.209 |
+| 13 | France | 78 | 69,081,996 | 1.129 |
+| 14 | Belgium | 12 | 11,956,868 | 1.004 |
+| 15 | Canada | 30 | 41,798,407 | 0.718 |
+| 16 | Belarus | 6 | 9,056,080 | 0.663 |
+| 17 | Australia | 15 | 27,921,150 | 0.537 |
+| 18 | Poland | 19 | 37,212,000 | 0.511 |
+| 19 | Italy | 21 | 58,946,570 | 0.356 |
+| 20 | Japan | 34 | 122,430,000 | 0.278 |
+| 21 | Ukraine | 7 | 28,500,000 | 0.246 |
+| 22 | Russia | 30 | 146,028,325 | 0.205 |
+| 23 | South Africa | 12 | 63,522,380 | 0.189 |
+| 24 | Spain | 8 | 49,935,642 | 0.160 |
+| 25 | India | 13 | 1,429,404,000 | 0.009 |
+
+**Manual check (calculator, step-15 checkpoint):** Sweden 34 ÷ (10,623,148 ÷ 1,000,000) = 34 ÷ 10.623148 = 3.2006, which matches 3.20 in the table.

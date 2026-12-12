@@ -162,6 +162,9 @@ Remote Control was switched on for Agent A, the `kg-a` session. The session then
 - The step-14 prompt made B call **`ListAgents`**. B found "Agent A – countries knowledge (kg-a)" and used **`SendMessage`** to send *"PING from coordinator. Reply PONG and the folder you run in."*
 - Agent A answered: **`PONG from Agent A — running in C:\Users\…\AI-Course\L07\kg-a`**.
 - Evidence comes from the sessions' own transcripts. Remote Control was on, but the moment the PING (and, in step 15, the 25-country request) arrived at Agent A was not captured in Chrome.
+- **Repeat on 2026-12-12 (new evidence, added after the partner review):** Agent A was reopened with Remote Control on and shown in Chrome. The coordinator was sent the lecturer's step-14 prompt again and sent a new PING through ListAgents and SendMessage. In Chrome, Agent A shows the incoming message and its PONG with the kg-a folder. The original step-14 evidence above is unchanged. The step-15 request was not repeated: a graph-only rerun (about 30–50k tokens) would return missing populations for nearly all 25 countries.
+
+![Step 14 repeat: Agent A in Chrome receives the PING and answers PONG](screenshots/step14_repeat_chrome_ping_pong.png)
 - The message went over a local Windows named pipe (`\\.\pipe\LOCAL\cc-msg-…`), not over the internet. The step-16 fallback (`claude -p` inside kg-a) was **not needed**.
 
 ![PING/PONG transcript](screenshots/step14_ping_pong_transcript.png)

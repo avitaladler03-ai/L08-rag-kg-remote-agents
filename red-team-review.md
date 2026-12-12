@@ -16,7 +16,7 @@ Reviewed against the lecturer's deck (steps 1–18 and the submission checklist)
 | 11 ✅ | `tokens.md`: cost per question, full/partial, build cost from cost.json, break-even, 3 sentences | `tokens.md` (no break-even exists) | PASS |
 | 12 | Remote Control: question typed in Chrome, answer shows kg-a | RC on for A; question typed in Chrome, answer from kg-a (screenshot step12, `logs/session_A_audit.txt`) | PASS |
 | 13 | Coordinator with the exact role prompt, replies "ready" | `logs/session_B_coordinator_audit.txt` | PASS |
-| 14 | ListAgents + SendMessage PING → PONG with the kg-a path | audit log, screenshot step14 | PASS |
+| 14 | ListAgents + SendMessage PING → PONG with the kg-a path | audit log, screenshot step14; repeat 2026-12-12 seen in Chrome (`step14_repeat_chrome_ping_pong.png`) | PASS |
 | 15 ✅ | Top 10 per million, budget 1500, populations from A, provenance column, missing data, manual check | `kg-b/combined-answer.md`; B never read kg-a files (audit) | PASS (values come from graphify's converted sheet text, documented) |
 | 16 | Fallback only if 14 fails | not used | PASS (N/A) |
 | 17 | Three safety answers (+ optional delete experiment) | README and reflection; A refused to relay the delete request | PASS |
@@ -57,3 +57,9 @@ Second check of the repository against the lecturer's slides (steps 1–18 and t
 - *Clarity note:* `tokens.md` labels the graph rows "partial", and README explains that the graph route produced no ranking at all. Both statements are consistent; README gives the more precise wording.
 
 **Partner assessment:** the evidence supports a self-grade of about 90. The main deductions are the step-7 coverage limitation and the missing Chrome views for steps 14 and 15.
+
+## Follow-up check (2026-12-12): step 15 country count
+The partner review recomputed 27 per-million values, while step 15 asks for the top 25 countries by laureate count. A deterministic check of the ByCountry counts in the kg-b converted sheet resolves this. Ranks 1–24 run down to Ukraine (7 laureates). Belarus, Czech Republic and Egypt then tie at 6 laureates for 25th place, and the next country, Finland, has 5. Any strict top 25 would have to drop two of the three tied countries arbitrarily, so the mission kept all three (24 + 3 = 27). This is stated in `kg-b/combined-answer.md`. Their per-million values are 0.663, 0.550 and 0.055, far below 10th place (1.358), so the top 10 is the same under every tie-break. No correction to the ranking is needed.
+
+## Follow-up (2026-12-12): Chrome evidence for step 14
+This addresses the partner review's Chrome-view finding for step 14. Agent A was reopened with Remote Control on, and the coordinator repeated the step-14 PING with the lecturer's prompt. The Chrome view of Agent A shows the incoming message and the PONG with the kg-a folder (`screenshots/step14_repeat_chrome_ping_pong.png`, cropped to hide the session URL). The original 2026-12-09 evidence is kept. Step 15's Chrome view remains open: the mission was not rerun, because a graph-only rerun would cost about 30–50k tokens and would return missing populations for nearly every country.

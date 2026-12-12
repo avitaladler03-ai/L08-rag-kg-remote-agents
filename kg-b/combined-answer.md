@@ -26,6 +26,8 @@
 
 ## All countries looked at (top 25 by count, plus 2 tied at 25th place)
 
+*Note added 2026-12-12, after the partner review; the mission output below is unchanged:* Ranks 1–24 by count end with Ukraine (7). Belarus, Czech Republic and Egypt tie at 6 for 25th place, and the next country, Finland, has 5. All three tied countries are kept, which gives 27 rows. The top 10 is the same under any tie-break.
+
 | Per-million rank | Country | Count rank | Laureates (kg-b) | Population (kg-a) | kg-a source line | Per million |
 | ---: | --- | ---: | ---: | ---: | --- | ---: |
 | 1 | Sweden | 5= | 34 | 10,623,148 | L95 | 3.201 |

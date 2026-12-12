@@ -64,6 +64,8 @@ The partner review recomputed 27 per-million values, while step 15 asks for the 
 ## Follow-up (2026-12-12): Chrome evidence for step 14
 This addresses the partner review's Chrome-view finding for step 14. Agent A was reopened with Remote Control on, and the coordinator repeated the step-14 PING with the lecturer's prompt. The Chrome view of Agent A shows the incoming message and the PONG with the kg-a folder (`screenshots/step14_repeat_chrome_ping_pong.png`, cropped to hide the session URL). The original 2026-12-09 evidence is kept. Step 15's Chrome view remains open: the mission was not rerun, because a graph-only rerun would cost about 30–50k tokens and would return missing populations for nearly every country.
 
+**Chrome evidence for the improved-graph step 15:** not captured. After the run, the Chrome view of Agent A did not update. Even after a refresh it still showed the session as archived, with the earlier graph-only (MISSING) exchange as the last messages. The improved-graph exchange is evidenced by the sessions' transcripts, `kg-b/combined-answer-improved-graphs.md`, and the 25/25 validation against the xlsx. Chrome screenshots exist for step 12, step 14 (expanded PING/PONG) and the graph-only step-15 repeat.
+
 ## Compliance audit (2026-12-12): documented is not the same as done
 | Gap | Status | What it would take to close |
 | --- | --- | --- |

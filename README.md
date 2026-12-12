@@ -190,6 +190,8 @@ Remote Control was switched on for Agent A, the `kg-a` session. The session then
 | 10 | Israel | 14 | 10,310,300 | 1.36 |
 
 **Manual check:** Sweden 34 ÷ 10.623148 = 3.20. Sweden (3.20) and Switzerland (2.94) have exactly the same values as in the direct read, which cross-checks the two pipelines.
+**Exactly 25 (added 2026-12-12):** Three countries tie at 25th place. A strict top 25 that breaks ties alphabetically gives the same top 10 (`scripts/strict_top25.py`, appendix in `kg-b/combined-answer.md`). A manual calculator check of Sweden (34 ÷ 10.623148 = 3.2006) is recorded there too. Status against the checkpoint: **partial**. The numbers came from graphify's converted sheet text, reached through graph source pointers rather than country nodes, and A receiving the list was not seen in Chrome. See the compliance audit in `red-team-review.md`.
+
 **Limitation:** the mission covers only the top 25 countries by laureate count, as the prompt asks. Faroe Islands, Saint Lucia and Iceland lead the all-country ranking but fall outside that scope, and `combined-answer.md` says so. The graph nodes alone could not answer the question. The agents had to follow the graph's source pointers into `graphify-out/converted/`.
 
 ![combined-answer.md](screenshots/step15_combined_answer_md.png)

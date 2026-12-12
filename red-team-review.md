@@ -75,3 +75,15 @@ This addresses the partner review's Chrome-view finding for step 14. Agent A was
 | Step 15: exactly 25 countries | **Closed** | A deterministic alphabetical tie-break gives the same top 10 (`scripts/strict_top25.py`, `logs/step15_strict_top25.txt`). |
 | Step 15: manual calculator check | **Closed** | Written in `combined-answer.md`. |
 | Step 14: PING text visible in Chrome | **Closed** | `step14_repeat_chrome_ping_pong_expanded.png` shows the PING text and the PONG |
+
+## Final self-assessment (2026-12-12): 92
+Noa's earlier assessment of about 90 is kept above. It was written before the follow-up work.
+- **Raised by:**
+  - Chrome evidence now exists for steps 12, 14 (expanded PING/PONG) and the graph-only step 15.
+  - A strict top 25 with a manual check.
+  - The improved-graph experiment, which has an Israel node, 25/25 values validated against the xlsx, and a graph-only top 10 identical to the reference.
+- **Held back by:**
+  - The original graphs, which are the measured ones, still have no country nodes.
+  - The fix relies on our own preprocessing rather than graphify reading the xlsx directly.
+  - The improved-graph run was not seen in Chrome.
+  - The lecturer's prompts were delivered by an orchestrating session.

@@ -22,3 +22,11 @@
 3. **Laureate counts are not reliable.** poc-b's country nodes have no count attribute. Counting laureate edges gives 10 for Israel, while the workbook has 14, so 4 laureates were lost in extraction. The graph undercounts.
 
 **Conclusion:** per-country documents fix node coverage (step 7) and make populations retrievable from the graph. Nobel counts taken from graph edges remain incomplete, so a graph-only step 15 would still be partly wrong for kg-b.
+
+## Proof of concept C (2026-12-12): Nobel count as a stated fact
+`poc-c/` holds Israel and Sweden only. Each document has no laureate list, just the count written as a fact: "Total Nobel laureates of Sweden: 34" and "Sweden has 34 Nobel laureates".
+
+- Build: `/graphify .` headless, $1.18, 150 s. graph.json was not edited.
+- **Result: success.** The extractor made the count its own node, linked from the country node: `Sweden --references--> "Sweden Nobel Laureates: 34 (2000 to today)"`, and the same for Israel with 14. `graphify explain "Sweden"` prints the node, so the number is retrievable through the supported query CLI, not only from graph.json.
+- Checked against nobel.xlsx ByCountry: Israel 14, Sweden 34. Both match.
+- Query options: `graphify query` and `explain` print labels and edges only. graphify's MCP `get_node` prints only a node's `attributes` field, not the top-level fields where poc-a stored population. Numbers are therefore reliably queryable only when the extractor makes them part of a node label, as it did here.

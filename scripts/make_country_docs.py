@@ -59,4 +59,16 @@ elif kind == "nobel":
                 f"## Laureates of {c}\n\n" + "\n".join(f"- {p}" for p in people) + "\n\n"
                 f"Source: nobel.xlsx, sheets ByCountry and Laureates; counts from {src.get('ByCountry')}\n")
         (out / f"{slug(c)}.md").write_text(text, encoding="utf-8")
+elif kind == "nobelcount":
+    wb = openpyxl.load_workbook(root / "kg-b" / "nobel.xlsx", read_only=True, data_only=True)
+    count = {r["Country"]: r["Laureates"] for r in rows(wb, "ByCountry")}
+    src = {r["Sheet"]: r["URL"] for r in rows(wb, "Sources")}
+    for c, n in count.items():
+        if only and c not in only:
+            continue
+        text = (f"# {c}\n\n{c} is a country in the Nobel dataset (nobel.xlsx, 2000 to today).\n\n"
+                f"- Total Nobel laureates of {c}: {n}\n"
+                f"- Fact: {c} has {n} Nobel laureates (2000 to today).\n\n"
+                f"Source: nobel.xlsx, sheet ByCountry; counts from {src.get('ByCountry')}\n")
+        (out / f"{slug(c)}.md").write_text(text, encoding="utf-8")
 print(len(list(out.glob("*.md"))), "documents in", out)

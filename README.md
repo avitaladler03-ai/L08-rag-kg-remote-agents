@@ -161,6 +161,7 @@ Remote Control was switched on for Agent A, the `kg-a` session. The session then
 - Agent B started in `kg-b` with the lecturer's role prompt and replied `ready`.
 - The step-14 prompt made B call **`ListAgents`**. B found "Agent A – countries knowledge (kg-a)" and used **`SendMessage`** to send *"PING from coordinator. Reply PONG and the folder you run in."*
 - Agent A answered: **`PONG from Agent A — running in C:\Users\…\AI-Course\L07\kg-a`**.
+- Evidence comes from the sessions' own transcripts. Remote Control was on, but the moment the PING (and, in step 15, the 25-country request) arrived at Agent A was not captured in Chrome.
 - The message went over a local Windows named pipe (`\\.\pipe\LOCAL\cc-msg-…`), not over the internet. The step-16 fallback (`claude -p` inside kg-a) was **not needed**.
 
 ![PING/PONG transcript](screenshots/step14_ping_pong_transcript.png)

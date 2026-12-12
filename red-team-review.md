@@ -21,7 +21,7 @@ Reviewed against the lecturer's deck (steps 1–18 and the submission checklist)
 | 16 | Fallback only if 14 fails | not used | PASS (N/A) |
 | 17 | Three safety answers (+ optional delete experiment) | README and reflection; A refused to relay the delete request | PASS |
 | 18 | `reflection.md` with the 4 points; submission tree | `reflection.md` | PASS |
-| — | README with every checkpoint screenshot and an explanation | 14 embedded images, all links resolve | PASS |
+| — | README with every checkpoint screenshot and an explanation | 15 embedded images (16 files; the kg-b "Israel" search is linked in the text), all links resolve | PASS |
 | — | No credentials, Remote Control links, IDs or personal forms in the repo | grep scan; `.gitignore` | PASS |
 
 ## Defects found and fixed in this review
@@ -36,3 +36,24 @@ Fix options were investigated without spending model tokens (decision: keep as i
 ## Remaining risks
 - Graphs are summary-level (no Israel node), so graph-only answers are partial. This is a real result, reported rather than hidden.
 - The lecturer's prompts were delivered to sessions A and B by an orchestrating Claude session rather than typed by hand. The prompt text is verbatim, and the transcripts are in `logs/`.
+
+## Partner review (Noa)
+
+*How this review was done:* the checks and edits were run with Claude Code on Avital's computer, in the same environment where the project was built, so the review is not fully independent of that tooling. Noa reviewed and approved the findings and changes, and committed and pushed them from her own GitHub account.
+
+Second check of the repository against the lecturer's slides (steps 1–18 and the submission checklist). It used deterministic scripts and targeted reads only. No graphs were rebuilt, no experiments were rerun, and no data, measurements, screenshots or logs were changed.
+
+**Verified (PASS)**
+- `measure.md`: for all three rows, *after − before = difference* (7,100; 14,300; 14,100). The rows match the raw `/context` readings in `logs/measure_*/summary.json`.
+- Build cost: `cost.json` gives kg-a 69,931 and kg-b 69,400, total 139,331. The same values appear in README, `tokens.md` and `reflection.md`.
+- Break-even: a graph question (14,300) costs more than a direct read (7,100), so 139,331 + 14,300·N < 7,100·N has no positive N. The "no break-even" conclusion is correct.
+- `combined-answer.md`: all 27 per-million values were recomputed from their laureate and population columns, with 0 mismatches. Spot values: Sweden 34 ÷ 10.623148 = 3.20, Israel 14 ÷ 10.3103 = 1.36, Faroe Islands (direct read) 1 ÷ 0.055616 = 17.98.
+- Screenshots: all 15 embedded images exist and every link resolves. No Remote Control URL, ID number or personal form appears in the repository.
+
+**Findings**
+- *Minor (fixed):* this file said "14 embedded images". The README actually embeds 15.
+- *Minor (documented, not fixable now):* the step-14 and step-15 self-checks ask to *see in Chrome* the PING and the 25-country request arriving at Agent A. Remote Control was on, but those two moments were not captured in Chrome. Their evidence is the sessions' own transcripts (`logs/session_A_audit.txt`, `logs/session_B_coordinator_audit.txt`) and the step-14 screenshot of the coordinator transcript. Step 12 does have a Chrome screenshot. Status: PARTIAL for the Chrome-view part only.
+- *Confirmed limitation (steps 7 and 15):* neither graph has an Israel node, and the step-15 numbers come from graphify's converted sheet text, reached through the graph's source pointers. This is documented consistently in README, `reflection.md` and this review. Because step 10 itself anticipates partial graph answers, we agree with keeping the measured graphs unchanged.
+- *Clarity note:* `tokens.md` labels the graph rows "partial", and README explains that the graph route produced no ranking at all. Both statements are consistent; README gives the more precise wording.
+
+**Partner assessment:** the evidence supports a self-grade of about 90. The main deductions are the step-7 coverage limitation and the missing Chrome views for steps 14 and 15.
